@@ -25,6 +25,14 @@ h1. Koz's list
 * Routing from the inside out.  Cover the implementation of routing so new developers aren't too scared to send patches
 * Routing from the outside in.  Cover the user-facing features of routing.
 
+h2. Xavier's List
+
+* Caching: This guide explains caching in Rails. Types of caches, options for cache storage, best practices and gotchas, related server configuration, shortcomings, relevant plugins, etc.
+
+* Searching: This guide explains text search in Rails. Which options are currently available? Explain them and compare them, pros and cons of each one. This guide would cover best practices regarding UTF8 and normalization issues you may find interesting. It does not need to cover query languages in detail, it would be enough to give an intro to them and leave pointers to their documentation.
+
+* Multi-account applications: Multi-account applications have their own patterns and best practices. Write a guide about this topic: Explain multi-account interfaces such as account as subdomain, best practices to prevent cross-account vulnerabilities, advice about data modeling, server configuration, etc.
+
 h1. Notes
 
 * If you have written detailed blog posts on any of the the above topics, it'd really great if you could contribute the writing to Rails guides. You should still receive the same prize as anyone else ( whenever we get prize stuff sorted out :) )
