@@ -5,6 +5,6 @@ Official Rails Wiki: "http://wiki.rubyonrails.org/rails":http://wiki.rubyonrails
 * [[Rails Core Team|The core team]]
 * "Coding Standards":http://wiki.rubyonrails.com/rails/pages/CodingStandards
 
-== Suggestions/Refactoring
+h2. Suggestions/Refactoring
 
 * [[ActiveRecord Refactoring]]
