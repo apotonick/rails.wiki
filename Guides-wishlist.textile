@@ -1,3 +1,9 @@
+h2. ik5 wishlist
+
+* A sessions should add the sweep method made in the security guide, so there will be no need to copy paste it every time.
+* A useful authentication methods as part of the generators, with security features enabled by default (such as the session expiration).
+* Add list of commonly used filters such as for email to be used rather then reimplementing the filter ourself (I created a ruby based regex that works according to the email rfc for filter, I'm willing to share it wil everyone who is interested :) ) 
+
 h2. Hongli's List
 
 * An intro to ruby on Rails. what a web framework is, why it has been created, what Rails's philosphy is, etc. not unlike django book's intro. Not about writing Rails apps.
