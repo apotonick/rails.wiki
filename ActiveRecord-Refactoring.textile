@@ -2,8 +2,12 @@ We intend to clean up some of the internals of active record, if you're interest
 
 <h1> Callback chain for record instantiation </h1>
 <ul>
-<li>  To allow hooks for pluggable cache strategies </li>
-<li> SQL SELECT table_name.id CONDITIONS </li>
-<li> Less DB traffic ( single column only ) </li>
-<li> [pk1, pk2, pk3] => Cache Lookups via Memcached </li>
+<li>To allow hooks for pluggable cache strategies</li>
+<li>SQL SELECT table_name.id CONDITIONS</li>
+<li>Less DB traffic ( single column only )</li>
+<li>[pk1, pk2, pk3] => Cache Lookups via Memcached</li>
 </ul>
+
+<h1>Identity Map</h1>
+
+<p>Maybe? What else would we gain?</p>
