@@ -11,3 +11,11 @@ We intend to clean up some of the internals of active record, if you're interest
 <h1>Identity Map</h1>
 
 <p>Maybe? What else would we gain?</p>
+
+<p>For one, the need to call reload all over the place would mostly disappear and the stale data bugs those calls to reload represent would go away.</p>
+
+<p>There are two approaches I'm researching.</p>
+<ul>
+<li>A simple hash, like datamapper, using a simple block approach for clearing it after a request, like the query cache.</li>
+<li>A weak hash implementation where no explicit clearing is needed, the garbage collector handles it for us</li>
+</ul>
