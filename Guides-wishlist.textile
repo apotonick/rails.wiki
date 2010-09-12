@@ -1,8 +1,8 @@
 h2. Hongli's List
 
-* An intro to ruby on rails. what a web framework is, why it has been created, what rails's philosphy is, etc. not unlike django book's intro
+* An intro to ruby on Rails. what a web framework is, why it has been created, what Rails's philosphy is, etc. not unlike django book's intro. Not about writing Rails apps.
 * A multi-platform installation tutorial
-* A tutorial on writing a simple rails app
+* Simple Rails 2.1 tutorial for total newbies, similar to O'Reilly's 1.2 tutorial. Most of the existing Rails 2 tutorials assumes that the reader has previous experience with Rails. The new tutorial should also point to Ruby tutorials - learning Ruby must be mandatory, we don't want newcomers to expect being able to use Rails without knowing Ruby.
 * The security guide needs to be updated with rails 2.0 stuff, like the new cookies session manager, http basic authentication, cross domain request forgery protection, etc
 
 h2. Pratik's List
