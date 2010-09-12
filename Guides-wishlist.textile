@@ -15,7 +15,7 @@ h2. Pratik's List
 * A guide to with_scope and named_scope
 * Guide to RESTful design
 * Howto : Profile/benchmark a rails application
-* Howto : Debug rails Applications ruby-debug/degugger option etc.
+* Howto : Debug rails Applications ruby-debug/debugger option etc.
 * Howto : Rails Routing
 * Howto : Multipart forms/File uploading. Maybe include info on upload progress bar stuff as well.
 * Howto : Secure downloads with X-Sendfile & family
