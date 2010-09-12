@@ -4,3 +4,7 @@ Official Rails Wiki: "http://wiki.rubyonrails.org/rails":http://wiki.rubyonrails
 * "Bug reports and patches":http://rails.lighthouseapp.com/
 * [[Rails Core Team|The core team]]
 * "Coding Standards":http://wiki.rubyonrails.com/rails/pages/CodingStandards
+
+== Suggestions/Refactoring
+
+* [[ActiveRecord Refactoring]]
