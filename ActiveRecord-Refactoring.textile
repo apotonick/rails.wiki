@@ -1,0 +1,1 @@
+We intend to clean up some of the internals of active record, if you're interested in helping out, add your ideas here.
