@@ -17,6 +17,11 @@ h2. Pratik's List
 * Howto : Multipart forms/File uploading. Maybe include info on upload progress bar stuff as well.
 * Howto : Secure downloads with X-Sendfile & family
 
+h1. Koz's list
+
+* Routing from the inside out.  Cover the implementation of routing so new developers aren't too scared to send patches
+* Routing from the outside in.  Cover the user-facing features of routing.
+
 h1. Notes
 
 * If you have written detailed blog posts on any of the the above topics, it'd really great if you could contribute the writing to Rails guides. You should still receive the same prize as anyone else ( whenever we get prize stuff sorted out :) )
