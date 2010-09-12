@@ -33,6 +33,10 @@ h2. Xavier's List
 
 * Multi-account applications: Multi-account applications have their own patterns and best practices. Write a guide about this topic: Explain multi-account interfaces such as account as subdomain, best practices to prevent cross-account vulnerabilities, advice about data modeling, server configuration, SSL certificates, etc.
 
+h2. Mike's List
+
+* Guide to core extensions (activesupport/core_ext) - there are too many devs doing things the hard way and reinventing the wheel because they don't know about the little utility methods in Rails.
+
 h1. Notes
 
 * If you have written detailed blog posts on any of the the above topics, it'd really great if you could contribute the writing to Rails guides. You should still receive the same prize as anyone else ( whenever we get prize stuff sorted out :) )
