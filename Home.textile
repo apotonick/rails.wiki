@@ -1,4 +1,6 @@
 Official Rails Wiki: "http://wiki.rubyonrails.org/rails":http://wiki.rubyonrails.org/rails
 
+* "Development mailing list":http://groups.google.com/group/rubyonrails-core
+* "Bug reports and patches":http://rails.lighthouseapp.com/
+* [[Rails Core Team|The core team]]
 * "Coding Standards":http://wiki.rubyonrails.com/rails/pages/CodingStandards
-* [[Pull Requests, Patches & Tickets|PullRequestsPatchesTickets]]
