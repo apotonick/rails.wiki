@@ -2,3 +2,13 @@
 * A multi-platform installation tutorial
 * A tutorial on writing a simple rails app
 * The security guide needs to be updated with rails 2.0 stuff, like the new cookies session manager, http basic authentication, cross domain request forgery protection, etc
+
+h2. Pratik's List
+
+* A guide to AR associations : bt/habtm/hm/hm:t/ho/ho:t. Very basic, with pictures and real life examples. Lets go back to the basics.
+* How to debug rails Applications ruby-debug/degugger option etc.
+* Exception Handling - rescue_from/various plugings etc./best practices
+* A guide to with_scope and named_scope
+* How to profile/benchmark a rails application
+* Guide to RESTful design
+* Howto : Rails Routing
