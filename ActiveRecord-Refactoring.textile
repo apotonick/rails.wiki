@@ -21,3 +21,16 @@ We intend to clean up some of the internals of active record, if you're interest
 </ul>
 
 <p>See one basic implementation in the <a href="http://github.com/technoweenie/active_record_context/tree">active_record_context</a> plugin.  It's been serving me very well in Lighthouse.<p>
+
+h1.  Cleaner scoping implementation
+
+with_scope is currently implemented in about 15 seperate spaces, as is the meaning of nested scopes.  It'd be nice to tidy up the implementation to something a little more coherent:
+
+* Defined semantics for scope merging
+* A single location for all of the implementations.
+
+This will probably lead to some hints as to a much nicer query api too.
+
+h1. Query Generation
+
+All that SQL String manipulation is kinda lame, it'd be nice to hide that all behind a library of some sort, or at least some simple 'Query' classes.
