@@ -41,4 +41,4 @@ h1. Associations
 
 h1. ActiveModel
 
-Refactor and extract extractable things, such as validations/errors, observers and callbacks, into includeable mules (shameless self promote: http://github.com/leethal/rails/tree/activemodel_cleanup/activemodel)
+Refactor and extract extractable things, such as validations/errors, observers and callbacks, into includeable modules (shameless self promote: http://github.com/leethal/rails/tree/activemodel_cleanup/activemodel)
