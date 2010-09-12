@@ -13,7 +13,7 @@ We intend to clean up some of the internals of active record, if you're interest
 <p>Maybe? What else would we gain?</p>
 
 <p>For one, the need to call reload all over the place would mostly disappear and the stale data bugs those calls to reload represent would go away.</p>
-<p>It is also highly valuable as an object-level cache. You can pull records in the most efficient way possible and then them naturally, say through associations, without having to worry about performance characteristics.</p>
+<p>It is also highly valuable as an object-level cache. You can pull records from the db/memcache in the most efficient way possible and then use them naturally, say through associations, without having to worry about i/o performance characteristics.</p>
 
 <p>There are two approaches I'm researching.</p>
 <ul>
