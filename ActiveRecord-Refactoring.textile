@@ -1,7 +1,9 @@
 We intend to clean up some of the internals of active record, if you're interested in helping out, add your ideas here.
 
 <h1> Callback chain for record instantiation </h1>
-*  To allow hooks for pluggable cache strategies
-* SQL SELECT table_name.id CONDITIONS
-* Less DB traffic ( single column only )
-* [pk1, pk2, pk3] => Cache Lookups via Memcached
+<ul>
+<li>  To allow hooks for pluggable cache strategies </li>
+<li> SQL SELECT table_name.id CONDITIONS </li>
+<li> Less DB traffic ( single column only ) </li>
+<li> [pk1, pk2, pk3] => Cache Lookups via Memcached </li>
+</ul>
