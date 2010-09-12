@@ -34,3 +34,7 @@ This will probably lead to some hints as to a much nicer query api too.
 h1. Query Generation
 
 All that SQL String manipulation is kinda lame, it'd be nice to hide that all behind a library of some sort, or at least some simple 'Query' classes.
+
+h1. ActiveModel
+
+Refactor and extract extractable things, such as validations/errors, observers and callbacks, into includeable models (shameless self promote: http://github.com/leethal/rails/tree/activemodel_cleanup/activemodel)
