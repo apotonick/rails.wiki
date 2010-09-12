@@ -1,9 +1,10 @@
-Official Rails Wiki: "http://wiki.rubyonrails.org/rails":http://wiki.rubyonrails.org/rails
+h2. Rails Dev
 
-* "Development mailing list":http://groups.google.com/group/rubyonrails-core
 * "Bug reports and patches":http://rails.lighthouseapp.com/
-* [[Rails Core Team|The core team]]
+* "Official Rails Wiki":http://wiki.rubyonrails.org/rails
+* "Development mailing list":http://groups.google.com/group/rubyonrails-core
 * "Coding Standards":http://wiki.rubyonrails.com/rails/pages/CodingStandards
+* [[Rails Core Team|The core team]]
 
 h2. Suggestions/Refactoring
 
