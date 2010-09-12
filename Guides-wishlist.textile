@@ -1,3 +1,5 @@
+h2. Hongli's List
+
 * An intro to ruby on rails. what a web framework is, why it has been created, what rails's philosphy is, etc. not unlike django book's intro
 * A multi-platform installation tutorial
 * A tutorial on writing a simple rails app
