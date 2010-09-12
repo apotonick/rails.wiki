@@ -41,7 +41,7 @@ h1. Associations
 
 * Move all SQL logic out of associations (rely on with_scope) so associations can be extracted to ActiveModel (pipe dream)
 
-<Rafis23 adds> I don't see why this is a pipe dream.  Associations are just data relations expressible in Arel.  They do not rely on a database at all, so their Ruby implementation should not be tied to a database.
+Rafis23 adds: I don't see why this is a pipe dream.  Associations are just data relations expressible in Arel.  They do not rely on a database at all, so their Ruby implementation should not be tied to a database.
 
 h1. ActiveModel
 
@@ -76,4 +76,4 @@ It'd be nice to use dirty tracking to have cascaded saves work for new and non-n
 
 Finally, unrelated to AR, the biggest hole in the Rails framework right now is that there is not One Preferred Way of doing asynchronous background jobs. These are so common for image resizing, sms delivery, facebook api crap. Every codebase I look at has a completely different way of doing it, and it's always a huge amount of infrastructure--queues and daemons--that takes week to make robust. It's a big part of the puzzle of why FFS scaled well and why Twitter scales as far as it does.
 
-<Rafis23 adds> I agree with Nick.  To clarify, an association isn't even an AR class, it's an ActiveModel class.  It, like every other query, is simply a relation.  These relations should be coded at the object level, in Ruby (i.e. Arel).  They are relational algebra concepts independent of a database.
+Rafis23 adds: I agree with Nick.  To clarify, an association isn't even an AR class, it's an ActiveModel class.  It, like every other query, is simply a relation.  These relations should be coded at the object level, in Ruby (i.e. Arel).  They are relational algebra concepts independent of a database.
