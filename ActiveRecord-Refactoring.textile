@@ -17,7 +17,7 @@ We intend to clean up some of the internals of active record, if you're interest
 <p>There are two approaches I'm researching.</p>
 <ul>
 <li>A simple hash, like datamapper, using a simple block approach for clearing it after a request, like the query cache.</li>
-<li>A weak hash implementation where no explicit clearing is needed, the garbage collector handles it for us</li>
+<li>A weak hash implementation where no explicit clearing is needed, the garbage collector handles it for us "or not - datamapper guys talking about weakrefs on irc":http://groups.google.com/group/datamapper/browse_thread/thread/570fee8fbcdf0c08</li>
 </ul>
 
 <p>See one basic implementation in the <a href="http://github.com/technoweenie/active_record_context/tree">active_record_context</a> plugin.  It's been serving me very well in Lighthouse.<p>
