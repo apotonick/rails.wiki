@@ -31,7 +31,7 @@ h2. Xavier's List
 
 * Searching: This guide explains text search in Rails. Which options are currently available? Explain them and compare them, pros and cons of each one. This guide would cover best practices regarding UTF8 and normalization issues you may find interesting. It does not need to cover query languages in detail, it would be enough to give an intro to them and leave pointers to their documentation.
 
-* Multi-account applications: Multi-account applications have their own patterns and best practices. Write a guide about this topic: Explain multi-account interfaces such as account as subdomain, best practices to prevent cross-account vulnerabilities, advice about data modeling, server configuration, etc.
+* Multi-account applications: Multi-account applications have their own patterns and best practices. Write a guide about this topic: Explain multi-account interfaces such as account as subdomain, best practices to prevent cross-account vulnerabilities, advice about data modeling, server configuration, SSL certificates, etc.
 
 h1. Notes
 
