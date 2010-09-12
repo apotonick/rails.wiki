@@ -5,6 +5,7 @@ h2. Rails Dev
 * "Development mailing list":http://groups.google.com/group/rubyonrails-core
 * "Coding Standards":http://wiki.rubyonrails.com/rails/pages/CodingStandards
 * "Rails Core Team":http://www.rubyonrails.org/core
+* "Home":http://www.rubyonrails.org/
 
 h2. Suggestions/Refactoring
 
