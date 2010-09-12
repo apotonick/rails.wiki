@@ -7,6 +7,7 @@ h2. Hongli's List
 
 h2. Pratik's List
 
+* Component wise introduction
 * A guide to AR associations : bt/habtm/hm/hm:t/ho/ho:t. Very basic, with pictures and real life examples. Lets go back to the basics.
 * Exception Handling - rescue_from/various plugings etc./best practices
 * A guide to with_scope and named_scope
