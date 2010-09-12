@@ -8,12 +8,14 @@ h2. Hongli's List
 h2. Pratik's List
 
 * A guide to AR associations : bt/habtm/hm/hm:t/ho/ho:t. Very basic, with pictures and real life examples. Lets go back to the basics.
-* How to debug rails Applications ruby-debug/degugger option etc.
 * Exception Handling - rescue_from/various plugings etc./best practices
 * A guide to with_scope and named_scope
-* How to profile/benchmark a rails application
 * Guide to RESTful design
+* Howto : Profile/benchmark a rails application
+* Howto : Debug rails Applications ruby-debug/degugger option etc.
 * Howto : Rails Routing
+* Howto : Multipart forms/File uploading. Maybe include info on upload progress bar stuff as well.
+* Howto : Secure downloads with X-Sendfile & family
 
 h1. Notes
 
