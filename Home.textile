@@ -1,1 +1,4 @@
-Welcome to the rails wiki!
+Official Rails Wiki: "http://wiki.rubyonrails.org/rails":http://wiki.rubyonrails.org/rails
+
+[[Coding Guidelines]]
+[[Pull Requests, Patches & Tickets]]
