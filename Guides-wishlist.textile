@@ -1,0 +1,4 @@
+* An intro to ruby on rails. what a web framework is, why it has been created, what rails's philosphy is, etc. not unlike django book's intro
+* A multi-platform installation tutorial
+* A tutorial on writing a simple rails app
+* The security guide needs to be updated with rails 2.0 stuff, like the new cookies session manager, http basic authentication, cross domain request forgery protection, etc
