@@ -14,3 +14,7 @@ h2. Pratik's List
 * How to profile/benchmark a rails application
 * Guide to RESTful design
 * Howto : Rails Routing
+
+h1. Notes
+
+* If you have written detailed blog posts on any of the the above topics, it'd really great if you could contribute the writing to Rails guides. You should still receive the same prize as anyone else ( whenever we get prize stuff sorted out :) )
