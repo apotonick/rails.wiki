@@ -1,4 +1,4 @@
 Official Rails Wiki: "http://wiki.rubyonrails.org/rails":http://wiki.rubyonrails.org/rails
 
-* [[Coding Guidelines|CodingGuidelines]]
+* "Coding Standards":http://wiki.rubyonrails.com/rails/pages/CodingStandards
 * [[Pull Requests, Patches & Tickets|PullRequestsPatchesTickets]]
