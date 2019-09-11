@@ -6,6 +6,7 @@ h2. Rails Dev
 * "Coding Standards":http://wiki.rubyonrails.com/rails/pages/CodingStandards
 * "Rails Core Team":http://www.rubyonrails.org/core
 * "Home":http://www.rubyonrails.org/
+* "Official WordPress Security Blog":https://secure.wphackedhelp.com/blog/
 
 h2. Suggestions/Refactoring
 
