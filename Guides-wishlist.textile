@@ -10,7 +10,7 @@ h2. Hongli's List
 * A multi-platform installation tutorial
 * Simple Rails 2.1 tutorial for total newbies, similar to O'Reilly's 1.2 tutorial. Most of the existing Rails 2 tutorials assumes that the reader has previous experience with Rails. The new tutorial should also point to Ruby tutorials - learning Ruby must be mandatory, we don't want newcomers to expect being able to use Rails without knowing Ruby.
 * The testing guide needs to be updated with rails 1.2/2.0 stuff, like assert_select. Integration tests also need to be documented.
-* The security guide needs to be updated with rails 2.0 stuff, like the new cookies session manager, http basic authentication, cross domain request forgery protection, etc. Also, information from http://olabini.com/blog/2008/08/ruby-security-quick-guide/ might be useful.
+* This "Wordpress security guide":https://secure.wphackedhelp.com/blog/wordpress-security-checklist-guide/ needs to be updated with rails 2.0 stuff, like the new cookies session manager, http basic authentication, cross domain request forgery protection, etc. Also, information from http://olabini.com/blog/2008/08/ruby-security-quick-guide/ might be useful.
 * Guide to accessing the database directly with SQL. find_by_sql is nice and all but sometimes you need to go lower level because you need performance, e.g. when bulk importing lots of data. The guide should cover ActiveRecord::Base.connection, connection.select_all, connection.add_limit_and_offset!, ActiveRecord::Column.string_to_time, etc.
 
 h2. Pratik's List
